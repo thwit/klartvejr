@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta property="og:image" content="{{url_for('static', filename='sampleplot48.png')}}">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="902">
+    <meta property="og:image:height" content="479">
+
+    <link rel="image_src" href="{{url_for('static', filename='favicon-192x192.png')}}" />
+    <meta name="twitter:image" property="og:image" content="{{url_for('static', filename='favicon-192x192.png')}}" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="{{url_for('static', filename='apple-touch-icon.png')}}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{url_for('static', filename='favicon-32x32.png')}}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{url_for('static', filename='favicon-16x16.png')}}">
+    <link rel="manifest" href="{{url_for('static', filename='site.webmanifest')}}">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klart Vejr</title>
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            min-width: 100vw;
+            min-height: 100vh;
+            box-sizing: border-box;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: calc(1rem + 1vw);
+            /* Adjusts font size based on screen width */
+        }
+
+        img {
+            display: block;
+            width: auto;
+            height: auto;
+            max-width: 90%;
+            border: 1px solid rgb(156, 172, 184);
+            border-radius: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .footer img {
+            max-width: 120px;
+            max-height: 40px;
+            width: auto;
+            height: auto;
+            cursor: pointer;
+        }
+
+        .container {
+                width: 90%;
+                /* Default width for smaller screens */
+                max-width: 350px;
+                /* Maximum width for larger screens */
+                margin: 0 auto;
+                /* Center the container */
+                padding: 1rem;
+                /* Add some spacing inside the container */
+                box-sizing: border-box;
+                /* Include padding in the element's total width and height */
+                text-align: center;
+            }
+
+        #hiddenText {
+            display: block;
+            margin-top: 15px;
+            text-align: justify;
+            color: rgb(51, 73, 126);
+            font-size: calc(0.8rem + 0.45vw);
+            /* Scales text size responsively */
+        }
+
+        .clickable {
+            color: rgb(51, 73, 126);
+            cursor: pointer;
+            text-decoration: underline;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            font-size: calc(0.8rem + 0.45vw);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                margin-bottom: 15px;
+                font-size: 1.3rem;
+                /* Smaller font for smaller screens */
+            }
+
+            .footer img {
+                max-width: 100px;
+                max-height: 35px;
+            }
+
+            #hiddenText {
+                font-size: 0.8rem;
+                /* Smaller text on smaller screens */
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1rem;
+                /* Further reduced font size for very small screens */
+            }
+
+            .footer img {
+                max-width: 80px;
+                max-height: 30px;
+            }
+
+            #hiddenText {
+                font-size: 0.7rem;
+                /* Even smaller text for small screens */
+            }
+        }
+
+        .responsive-image {
+            width: 100%;
+            max-width: 120px;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <img src="{{ src_48 }}" alt="Weather Data Plot 48 hour" style="margin-top: 20px;">
+    <br><br>
+    <img src="{{ src_all }}" alt="Weather Data Plot all" style="margin-top: 20px;">
+    <a href="https://www.linkedin.com/in/thomas-witting/" style="color: rgb(161, 161, 161);" target="_blank">Udvikler: Thomas Witting</a>
+
+</body>
+
+</html>
