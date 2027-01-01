@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klart Vejr - $city</title>
+
+    <meta property="og:image" content="static/sampleplot48.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="902">
+    <meta property="og:image:height" content="479">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="static/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="static/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="static/favicon-16x16.png">
+    <link rel="manifest" href="static/site.webmanifest">
+    <link rel="preconnect" href="https://api.met.no" crossorigin>
+
+    <style>
+        @font-face {
+            font-family: "Nunito Sans";
+            src: url("static/NunitoSans_7pt-Regular.ttf");
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: "Nunito Sans";
+            font-weight: bold;
+            src: url("static/NunitoSans_7pt-Bold.ttf");
+            font-display: swap;
+        }
+
+        body {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+        }
+
+        #charts {
+            display: contents;
+        }
+
+        svg {
+            display: block;
+            width: 90%;
+            max-width: 905px;
+            margin: 20px 0;
+            box-sizing: border-box;
+            border: 1px solid rgb(156, 172, 184);
+            border-radius: 8px;
+            font-family: "Nunito Sans", Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        svg .bold {
+            font-weight: bold;
+            font-size: 16.5px;
+        }
+
+        #status {
+            margin: 20vh 1rem;
+            text-align: center;
+        }
+
+        footer,
+        footer a {
+            color: rgb(110, 110, 110);
+            text-align: center;
+        }
+
+        footer {
+            margin: 0 1rem 1rem;
+        }
+    </style>
+</head>
+
+<body data-city="$city" data-lat="$lat" data-lon="$lon">
+    <p id="status" role="status">Henter vejrudsigt…</p>
+    <noscript>Siden kræver JavaScript for at hente vejrudsigten.</noscript>
+    <main id="charts"></main>
+    <footer>
+        Data fra <a href="https://www.yr.no/" target="_blank" rel="noopener">MET Norge (yr.no)</a>,
+        <a href="https://creativecommons.org/licenses/by/4.0/deed.da" target="_blank" rel="noopener">CC BY 4.0</a><br>
+        <a href="https://www.linkedin.com/in/thomas-witting/" target="_blank" rel="noopener">Udvikler: Thomas Witting</a>
+    </footer>
+    <script src="static/forecast.js"></script>
+</body>
+
+</html>
